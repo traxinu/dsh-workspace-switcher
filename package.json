@@ -1,0 +1,61 @@
+{
+  "name": "@traxinu/dsh-workspace-switcher",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Searchable, recency-sorted workspace switcher for the DSH web GUI.",
+  "license": "MIT",
+  "author": "traxinu",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "workspace",
+    "workspace-switcher"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/traxinu/dsh-workspace-switcher.git"
+  },
+  "homepage": "https://github.com/traxinu/dsh-workspace-switcher#readme",
+  "bugs": {
+    "url": "https://github.com/traxinu/dsh-workspace-switcher/issues"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/search-adapter.test.mjs"
+  },
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-api-session-controller",
+        "@deepseek-ai/dsh-api-workspace-controller",
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-shortcuts",
+        "@deepseek-ai/dsh-client-ui-sidebar",
+        "@deepseek-ai/dsh-client-ui-workspace"
+      ]
+    }
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Workspace switcher",
+    "description": "Adds a Switch workspace row above Settings in the sidebar; Cmd+Option+W (macOS) or Ctrl+Alt+W (Windows/Linux) opens it too. The picker shows workspaces as cards grouped by parent-folder hierarchy, sorted by recent activity, with session counts, running markers, browser-local pins, a current-workspace marker, and a shortcut to each workspace's latest session. Search matches workspace names/paths, session titles, and visible session content, including a substring fallback when the Host token search finds nothing; session results show snippets. Use Add workspace in the picker footer to register a folder. Pins and view preferences stay in this browser; rename and delete remain in the sidebar."
+  }
+}
